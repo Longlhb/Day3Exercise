@@ -1,0 +1,17 @@
+.content {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+.content img {
+    max-width: 100%;
+}
+
+.content p,
+.content ul,
+.content ol,
+.content blockquote {
+    margin: 30px 0;
+}
